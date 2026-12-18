@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bubu AR</title>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+  <style>
+    body { margin: 0; background: #111; }
+    model-viewer { width: 100vw; height: 100vh; }
+  </style>
+</head>
+<body>
+  <model-viewer
+    src="bubu_final2.glb"
+    ar
+    ar-modes="webxr scene-viewer quick-look"
+    camera-controls
+    autoplay
+    tone-mapping="neutral"
+    shadow-intensity="1">
+    <button slot="ar-button" style="position:absolute; bottom:24px; left:50%; transform:translateX(-50%); padding:12px 20px; border-radius:24px; border:none; background:#fff; font-weight:bold; cursor:pointer;">
+      Ver en tu espacio (AR)
+    </button>
+  </model-viewer>
+</body>
+</html>
